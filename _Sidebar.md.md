@@ -3,7 +3,7 @@
 * [Assembly](https://github.com/MacGyverr/ShelfClock-v2/wiki/02%E2%80%90Assembly.md)
 * [Configuration](https://github.com/MacGyverr/ShelfClock-v2/wiki/03%E2%80%90Configuration.md)
 * [Modes](https://github.com/MacGyverr/ShelfClock-v2/wiki/04%E2%80%90Modes.md)
-* [Weather & Tides](https://github.com/MacGyverr/ShelfClock-v2/wiki/05%E2%80%90Weather-and-Tides.md)
+* [Weather & Tides](https://github.com/MacGyverr/ShelfClock-v2/wiki/05%E2%80%90Weather%E2%80%90and%E2%80%90Tides.md)
 * [Schedules](https://github.com/MacGyverr/ShelfClock-v2/wiki/06%E2%80%90Schedules.md)
 * [OTA Firmware Upgrade](https://github.com/MacGyverr/ShelfClock-v2/wiki/07%E2%80%90OTA.md)
 * [Troubleshooting](https://github.com/MacGyverr/ShelfClock-v2/wiki/08%E2%80%90Troubleshooting.md)
