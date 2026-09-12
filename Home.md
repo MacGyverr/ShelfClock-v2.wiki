@@ -1,6 +1,6 @@
 # ShelfClock‑v2 Wiki
 
-![Front View — placeholder from `/diagrams`](https://raw.githubusercontent.com/MacGyverr/ShelfClock-v2/main/diagrams/PLACEHOLDER_front.png)
+![Front View — placeholder from `/diagrams`](https://github.com/MacGyverr/ShelfClock-v2/blob/main/diagrams/assembly.png)
 
 Welcome to the **ShelfClock‑v2** wiki. This project is an ESP32‑powered, LED shelf clock and ambient display with a web UI, modes for time/date/weather/media, and programmable schedules.
 
