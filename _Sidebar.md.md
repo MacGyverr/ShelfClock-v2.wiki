@@ -1,4 +1,4 @@
-* [Home](https://github.com/MacGyverr/ShelfClock-v2/wiki/Home.md)
+* [Home](https://github.com/MacGyverr/ShelfClock-v2/wiki)
 * [Features](https://github.com/MacGyverr/ShelfClock-v2/wiki/01%E2%80%90Features.md)
 * [Assembly](https://github.com/MacGyverr/ShelfClock-v2/wiki/02%E2%80%90Assembly.md)
 * [Configuration](https://github.com/MacGyverr/ShelfClock-v2/wiki/03%E2%80%90Configuration.md)
