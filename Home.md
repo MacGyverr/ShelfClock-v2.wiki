@@ -7,7 +7,7 @@ Welcome to the **ShelfClock‑v2** wiki. This project is an ESP32‑powered, LED
 > Images marked *placeholder* should be replaced with the correct file from [`/diagrams`](https://github.com/MacGyverr/ShelfClock-v2/tree/main/diagrams).
 
 ## Quick Links
-- **Features:** what it can do → [Features](01-Features.md)  
+- **Features:** what it can do → [Features](https://github.com/MacGyverr/ShelfClock-v2/wiki/01%E2%80%90Features.md)  
 - **Build it:** hardware, wiring, first boot → [Assembly](02-Assembly.md)  
 - **Configure it:** all settings pages explained → [Configuration](03-Configuration.md)  
 - **Run modes:** Timer, Scoreboard, Lightshow, Sound Meter, Spectrum Analyzer → [Modes](04-Modes.md)  
